@@ -8,4 +8,5 @@ gittel
 kakil
 glettel
 vallami
-sör
+bor
+
